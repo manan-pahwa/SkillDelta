@@ -1,0 +1,52 @@
+name: Nightly accuracy eval
+
+# The heavy layer: builds the full ESCO vocabulary (+ embeddings, ~420 MB model) and runs the
+# golden-set accuracy gates, the real-model semantic tests, and the threshold sweep. Too slow
+# and too large to run per-PR (see .docs/DECISIONS.md D26), so it runs on a schedule and on
+# manual dispatch. No API key/secret is needed — the embedding model is local
+# (sentence-transformers), so --ci-gate works entirely offline once the model is cached.
+on:
+  schedule:
+    - cron: "0 6 * * *"   # 06:00 UTC daily
+  workflow_dispatch:
+
+defaults:
+  run:
+    working-directory: normalization
+
+jobs:
+  accuracy-eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Cache the embedding model (avoid re-downloading ~420 MB each run)
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-all-mpnet-base-v2
+
+      - name: Install (with embeddings/torch)
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e '.[dev,api,embeddings]'
+
+      - name: Build the vocabulary DB (downloads ESCO CSV + embeds ~14k skills)
+        # --reset populates reuse_level directly from ESCO REUSELEVEL, which drives the
+        # transversal embedding-index filter (D21) — no separate backfill needed here.
+        run: python scripts/import_esco.py --reset
+
+      - name: Real-model semantic unit tests
+        run: pytest -m embedding
+
+      - name: Golden-set accuracy gates
+        run: python eval/run_normalization_eval.py --ci-gate
+
+      - name: Threshold sweep (artifact)
+        run: python eval/run_normalization_eval.py --sweep

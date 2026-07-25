@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.env
+
+# Data artifacts (regenerable from scripts/)
+data/*.db
+data/esco/*.csv
+
+# HuggingFace / sentence-transformers model cache if placed locally
+.cache/

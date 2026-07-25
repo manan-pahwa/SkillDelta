@@ -1,0 +1,137 @@
+{
+  "date": "2026-07-25T00:55:24.576928+00:00",
+  "split": "all",
+  "rows": 205,
+  "taxonomy_skills": 13936,
+  "fuzzy_threshold": 92.0,
+  "embed_threshold": 0.55,
+  "metrics": {
+    "accuracy": 0.9692307692307692,
+    "precision": 0.9820359281437125,
+    "recall": 0.9820359281437125,
+    "tp": 164,
+    "wrong": 0,
+    "missed": 3,
+    "false_accept": 3,
+    "tn": 25,
+    "negatives": 28,
+    "taxonomy_gap_correct": 10,
+    "taxonomy_gap_total": 10
+  },
+  "per_tier": {
+    "exact": {
+      "n": 134,
+      "correct": 134
+    },
+    "fuzzy": {
+      "n": 14,
+      "correct": 14
+    },
+    "embedding": {
+      "n": 19,
+      "correct": 16
+    }
+  },
+  "per_category": {
+    "alias": {
+      "n": 68,
+      "correct": 68
+    },
+    "abbreviation": {
+      "n": 18,
+      "correct": 18
+    },
+    "case_variant": {
+      "n": 16,
+      "correct": 16
+    },
+    "spacing_variant": {
+      "n": 10,
+      "correct": 10
+    },
+    "typo": {
+      "n": 20,
+      "correct": 18
+    },
+    "semantic": {
+      "n": 13,
+      "correct": 12
+    },
+    "dangerous_short": {
+      "n": 10,
+      "correct": 10
+    },
+    "parenthetical": {
+      "n": 4,
+      "correct": 4
+    },
+    "versioned": {
+      "n": 4,
+      "correct": 4
+    },
+    "header": {
+      "n": 3,
+      "correct": 3
+    },
+    "compound": {
+      "n": 6,
+      "correct": 6
+    },
+    "casing": {
+      "n": 1,
+      "correct": 1
+    },
+    "taxonomy_gap": {
+      "n": 10,
+      "correct": 10
+    },
+    "negative": {
+      "n": 22,
+      "correct": 19
+    }
+  },
+  "failures": [
+    {
+      "raw": "djnago",
+      "expected": "Django",
+      "got": "None",
+      "tier": "none",
+      "category": "typo"
+    },
+    {
+      "raw": "javascritp",
+      "expected": "JavaScript",
+      "got": "None",
+      "tier": "none",
+      "category": "typo"
+    },
+    {
+      "raw": "convolutional neural networks",
+      "expected": "deep learning",
+      "got": "None",
+      "tier": "none",
+      "category": "semantic"
+    },
+    {
+      "raw": "detail oriented",
+      "expected": "(should be no_match)",
+      "got": "attend to detail regarding jewellery creation",
+      "tier": "embedding",
+      "category": "negative"
+    },
+    {
+      "raw": "cross functional teams",
+      "expected": "(should be no_match)",
+      "got": "shape organisational teams based on competencies",
+      "tier": "embedding",
+      "category": "negative"
+    },
+    {
+      "raw": "day to day tasks",
+      "expected": "(should be no_match)",
+      "got": "prepare work instructions",
+      "tier": "embedding",
+      "category": "negative"
+    }
+  ]
+}

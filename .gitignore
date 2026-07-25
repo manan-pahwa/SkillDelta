@@ -1,0 +1,28 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Virtualenvs ---
+.venv/
+venv/
+env/
+
+# --- Secrets / local config ---
+.env
+.env.local
+.claude/settings.local.json
+
+# --- Data artifacts (regenerable: `scripts/import_esco.py --reset`) ---
+# The vocabulary DB is ~78MB with embeddings and is rebuilt from ESCO + the tech supplement.
+normalization/data/*.db
+normalization/data/esco/*.csv
+
+# --- Model / HF cache ---
+.cache/
+
+# NOTE: eval/results/*.json and *.md are intentionally TRACKED — they are the accuracy
+# baseline and the project's narrative artifact (recruiters read the trend), not ephemeral.

@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skilldelta-norm"
+version = "0.1.0"
+description = "Skill Delta — Normalization Cascade (entity linking for skills)"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.7",
+    "rapidfuzz>=3.9",
+    "numpy>=1.26",
+    "requests>=2.31",
+]
+
+[project.optional-dependencies]
+# Tier 3 pulls torch; kept optional so the core cascade installs without it.
+embeddings = ["sentence-transformers>=3.0"]
+api = ["fastapi>=0.111", "uvicorn[standard]>=0.30", "python-multipart>=0.0.9"]
+dev = ["pytest>=8.0", "httpx>=0.27"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# Fast CI run excludes the slow, real-model embedding tests (run them with `pytest -m embedding`).
+addopts = "-q -m 'not embedding'"
+markers = [
+    "embedding: semantic-correctness tests that load the real 420MB model (slow; opt-in)",
+]
+# Put the project root on sys.path so tests can import the `app` package (the FastAPI
+# layer isn't pip-installed the way `skilldelta_norm` is via `pip install -e .`).
+pythonpath = ["."]

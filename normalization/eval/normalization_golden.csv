@@ -1,0 +1,206 @@
+raw_string,expected_canonical,expected_outcome,category,notes,split
+JavaScript,JavaScript,match,alias,,dev
+JS,JavaScript,match,abbreviation,,dev
+Javascript,JavaScript,match,case_variant,,dev
+java script,JavaScript,match,spacing_variant,,dev
+ECMAScript,JavaScript,match,alias,,test
+TypeScript,TypeScript,match,alias,,dev
+ts,TypeScript,match,abbreviation,,dev
+React,React,match,alias,,dev
+react js,React,match,spacing_variant,,dev
+react.js,React,match,alias,,test
+reactjs,React,match,alias,,dev
+REACT,React,match,case_variant,,dev
+Node.js,Node.js,match,alias,,dev
+nodejs,Node.js,match,alias,,dev
+node js,Node.js,match,spacing_variant,,test
+Angular,Angular,match,alias,,dev
+Vue.js,Vue.js,match,alias,,dev
+vuejs,Vue.js,match,alias,,dev
+Python,Python (computer programming),match,alias,,dev
+py,Python (computer programming),match,abbreviation,,test
+python,Python (computer programming),match,case_variant,,dev
+Go,Go,match,alias,,dev
+golang,Go,match,alias,,dev
+Ruby,Ruby (computer programming),match,alias,,dev
+Rust,Rust,match,alias,,test
+Scala,Scala,match,alias,,dev
+Kotlin,Kotlin,match,alias,,dev
+Swift,Swift (computer programming),match,alias,,dev
+PHP,PHP,match,alias,,dev
+Perl,Perl,match,alias,,test
+C++,C++,match,alias,,dev
+cpp,C++,match,abbreviation,,dev
+C#,C#,match,alias,,dev
+csharp,C#,match,abbreviation,,dev
+.NET,.NET,match,alias,,test
+dotnet,.NET,match,abbreviation,,dev
+MATLAB,MATLAB,match,alias,,dev
+SQL,SQL,match,alias,,dev
+PostgreSQL,PostgreSQL,match,alias,,dev
+postgres,PostgreSQL,match,alias,,test
+psql,PostgreSQL,match,abbreviation,,dev
+MySQL,MySQL,match,alias,,dev
+MongoDB,MongoDB,match,alias,,dev
+Redis,Redis,match,alias,,dev
+scikit-learn,scikit-learn,match,alias,,test
+sklearn,scikit-learn,match,abbreviation,,dev
+scikit learn,scikit-learn,match,spacing_variant,,dev
+scikitlearn,scikit-learn,match,spacing_variant,,dev
+pandas,pandas,match,alias,,dev
+numpy,NumPy,match,case_variant,,test
+NumPy,NumPy,match,alias,,dev
+PyTorch,PyTorch,match,alias,,dev
+pytorch,PyTorch,match,case_variant,,dev
+torch,PyTorch,match,alias,,dev
+TensorFlow,TensorFlow,match,alias,,test
+tensorflow,TensorFlow,match,case_variant,,dev
+tensor flow,TensorFlow,match,spacing_variant,,dev
+machine learning,machine learning,match,alias,,dev
+ML,machine learning,match,abbreviation,,dev
+deep learning,deep learning,match,alias,,test
+NLP,natural language processing,match,abbreviation,,dev
+natural language processing,natural language processing,match,alias,,dev
+computer vision,computer vision,match,alias,,dev
+Docker,Docker,match,alias,,dev
+docker,Docker,match,case_variant,,test
+Kubernetes,Kubernetes,match,alias,,dev
+k8s,Kubernetes,match,abbreviation,,dev
+kubernetes,Kubernetes,match,case_variant,,dev
+Git,Git,match,alias,,dev
+Jenkins,Jenkins,match,alias,,test
+Terraform,Terraform,match,alias,,dev
+Ansible,Ansible,match,alias,,dev
+HTML,HTML,match,alias,,dev
+html5,HTML,match,alias,,dev
+CSS,CSS,match,alias,,test
+css3,CSS,match,alias,,dev
+Sass,Sass,match,alias,,dev
+Bootstrap,Bootstrap,match,alias,,dev
+Django,Django,match,alias,,dev
+Flask,Flask,match,alias,,test
+FastAPI,FastAPI,match,alias,,dev
+Spring Boot,Spring Boot,match,alias,,dev
+spring,Spring Boot,match,alias,,dev
+REST API,REST API,match,alias,,dev
+rest,REST API,match,abbreviation,,test
+GraphQL,GraphQL,match,alias,,dev
+Bash,Bash,match,alias,,dev
+AWS,Amazon Web Services,match,abbreviation,,dev
+aws,Amazon Web Services,match,abbreviation,,dev
+GCP,Google Cloud Platform,match,abbreviation,,test
+Azure,Microsoft Azure,match,alias,,dev
+Apache Spark,Apache Spark,match,alias,,dev
+spark,Apache Spark,match,alias,,dev
+Apache Kafka,Apache Kafka,match,alias,,dev
+kafka,Apache Kafka,match,alias,,test
+Hadoop,Hadoop,match,alias,,dev
+project management,project management,match,alias,,dev
+cloud computing,cloud technologies,match,abbreviation,,dev
+continuous integration,CI/CD,match,abbreviation,,dev
+ci/cd,CI/CD,match,abbreviation,,test
+type script,TypeScript,match,spacing_variant,,dev
+Java Script,JavaScript,match,spacing_variant,,dev
+graph ql,GraphQL,match,spacing_variant,,dev
+Postgres SQL,PostgreSQL,match,spacing_variant,,dev
+node.JS,Node.js,match,case_variant,,test
+GOLANG,Go,match,case_variant,,dev
+DOCKER,Docker,match,case_variant,,dev
+KUBERNETES,Kubernetes,match,case_variant,,dev
+mongodb,MongoDB,match,case_variant,,dev
+DJANGO,Django,match,case_variant,,test
+git,Git,match,case_variant,,dev
+BASH,Bash,match,case_variant,,dev
+javascrpt,JavaScript,match,typo,,dev
+javascrit,JavaScript,match,typo,,dev
+kubernets,Kubernetes,match,typo,,test
+kuberntes,Kubernetes,match,typo,,dev
+kubernetes cluster,Kubernetes,match,typo,,dev
+typescrpt,TypeScript,match,typo,,dev
+postgresql,PostgreSQL,match,typo,,dev
+tensorflwo,TensorFlow,match,typo,,test
+panda,pandas,match,typo,,dev
+djnago,Django,match,typo,,dev
+mongdb,MongoDB,match,typo,,dev
+tensorlow,TensorFlow,match,typo,,dev
+dockerr,Docker,match,typo,,test
+pythonn,Python (computer programming),match,typo,,dev
+angularr,Angular,match,typo,,dev
+jenkis,Jenkins,match,typo,,dev
+graphqel,GraphQL,match,typo,,dev
+scikit-lern,scikit-learn,match,typo,,test
+kubernetis,Kubernetes,match,typo,,dev
+javascritp,JavaScript,match,typo,,dev
+container orchestration,Kubernetes,match,semantic,embedding,dev
+deep neural networks,deep learning,match,semantic,embedding,dev
+natural language understanding,natural language processing,match,semantic,embedding,test
+Photoshop,Adobe Photoshop,match,semantic,brand_variant via embedding,dev
+Excel,use spreadsheets software,match,semantic,"brand->ESCO competence, embedding 0.557",dev
+MS Excel,use spreadsheets software,match,semantic,brand->ESCO competence,dev
+dockr,Docker,match,semantic,below fuzzy(90.9); resolves via embedding,dev
+neural networks,artificial neural networks,match,semantic,embedding,test
+web development,web programming,match,semantic,embedding,dev
+distributed systems,distributed computing,match,semantic,embedding,dev
+unit testing,perform software unit testing,match,semantic,embedding->ESCO competence,dev
+object oriented programming,object-oriented modelling,match,semantic,embedding,dev
+convolutional neural networks,deep learning,match,semantic,GAP: currently unresolved,test
+Java,Java (computer programming),match,dangerous_short,must NOT be JavaScript,dev
+R,R,match,dangerous_short,lone letter,dev
+Go,Go,match,dangerous_short,,dev
+C++,C++,match,dangerous_short,must NOT be C or C#,dev
+C#,C#,match,dangerous_short,must NOT be C or C++,test
+Ruby,Ruby (computer programming),match,dangerous_short,,dev
+Rust,Rust,match,dangerous_short,must NOT be R,dev
+SQL,SQL,match,dangerous_short,must NOT be MySQL,dev
+MySQL,MySQL,match,dangerous_short,must NOT be SQL,dev
+C,,no_match,dangerous_short,C-language absent from ESCO; must not map to C++/C#,test
+Python (advanced),Python (computer programming),match,parenthetical,adversarial edge (T2),dev
+SQL (intermediate),SQL,match,parenthetical,adversarial edge (T2),dev
+React (hooks),React,match,parenthetical,adversarial edge (T2),dev
+Java (backend),Java (computer programming),match,parenthetical,adversarial edge (T2),dev
+Python 3.11,Python (computer programming),match,versioned,adversarial edge (T2),test
+React 18,React,match,versioned,adversarial edge (T2),dev
+Node.js 20,Node.js,match,versioned,adversarial edge (T2),dev
+Java 17,Java (computer programming),match,versioned,adversarial edge (T2),dev
+Technical Skills: Python,Python (computer programming),match,header,adversarial edge (T2),dev
+Languages: Java,Java (computer programming),match,header,adversarial edge (T2),test
+Frameworks: React,React,match,header,adversarial edge (T2),dev
+CI/CD,CI/CD,match,compound,adversarial edge (T2),dev
+HTML/CSS,,no_match,compound,adversarial edge (T2),dev
+JavaScript/TypeScript,,no_match,compound,adversarial edge (T2),dev
+JavaScript/TypeScript/Node,,no_match,compound,adversarial edge (T2),test
+AWS/GCP/Azure,,no_match,compound,adversarial edge (T2),dev
+TCP/IP,,no_match,compound,adversarial edge (T2),dev
+iOS,iOS,match,casing,adversarial edge (T2),dev
+Bun,,taxonomy_gap,taxonomy_gap,real tool absent from ESCO,dev
+htmx,,taxonomy_gap,taxonomy_gap,real tool absent from ESCO,test
+Astro,,taxonomy_gap,taxonomy_gap,real tool absent from ESCO,dev
+Deno,,taxonomy_gap,taxonomy_gap,real tool absent from ESCO,dev
+SvelteKit,,taxonomy_gap,taxonomy_gap,real tool absent from ESCO,dev
+tRPC,,taxonomy_gap,taxonomy_gap,real tool absent from ESCO,dev
+Polars,,taxonomy_gap,taxonomy_gap,real tool absent from ESCO,test
+DuckDB,,taxonomy_gap,taxonomy_gap,real tool absent from ESCO,dev
+LangChain,,taxonomy_gap,taxonomy_gap,real tool absent from ESCO,dev
+Zustand,,taxonomy_gap,taxonomy_gap,real tool absent from ESCO,dev
+flurbotron,,no_match,negative,,dev
+asdfqwer zzz,,no_match,negative,,test
+qwlkkj supercalifragil,,no_match,negative,,dev
+totally made up frameworkzz,,no_match,negative,,dev
+team player,,no_match,negative,,dev
+5 years of experience,,no_match,negative,,dev
+self-starter,,no_match,negative,,test
+hard worker,,no_match,negative,,dev
+detail oriented,,no_match,negative,,dev
+fast learner,,no_match,negative,,dev
+results driven,,no_match,negative,,dev
+go-getter,,no_match,negative,,test
+wearing many hats,,no_match,negative,,dev
+responsible for,,no_match,negative,,dev
+cross functional teams,,no_match,negative,,dev
+various technologies,,no_match,negative,,dev
+strong work ethic,,no_match,negative,,test
+willing to learn,,no_match,negative,,dev
+proficient user,,no_match,negative,,dev
+and much more,,no_match,negative,,dev
+day to day tasks,,no_match,negative,,dev
+asdfqwer zzz nonsense,,no_match,negative,,test
